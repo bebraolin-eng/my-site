@@ -1,0 +1,69 @@
+#180b0bbd
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Мой хуй</title>
+
+<style>
+body {
+    background:green#17172b;
+    color: red;
+    font-family: Arial;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.card {
+    background: #282844;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 350px;
+    margin: 30px auto;
+}
+
+h1 {
+    color: #8295ff;
+}
+
+img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+button {
+    background: #5865f2;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-size: 17px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>MY WEBSITE</h1>
+
+<div class="card">
+
+<img src="https://picsum.photos/200"
+alt="Аватар">
+
+<h2>Мой профиль</h2>
+
+<p>Начинающий хуе сосатель</p>
+
+<button onclick="alert('Добро пожаловать!')">
+Мой профиль
+</button>
+
+</div>
+
+</body>
+</html>
